@@ -1,0 +1,28 @@
+commit all changes without stagig (-a)
+note: already tracked files, but not new/untracked files. 
+$ git commit -a -m "message"
+
+write multi-line commit messages
+If you just type git commit (no -m), your default editor will open so you can write a detailed, multi-line message:
+$ git commit 
+
+create an empty commit:
+$ git commit --allow-empty -m "Start Project"
+
+Quickly add staged changes to last commit, keep message:
+$ git commit --amend --no-edit
+
+Typo in your commit message: fix the last commit message.
+$ git commit --amend -m "Corrected message"  
+
+Check the latest commit
+$ git log -1
+
+View all commits (short format)
+$ git log --online
+
+Check what files were included in the latest commit
+$ git show --stat
+
+See the actual changes in the latest commit
+$ git show 

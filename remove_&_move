@@ -1,0 +1,23 @@
+You can delete or rename files with your normal tools, but then you have to stage the change yourself.
+
+$ git rm and  $ git mv   do both in one step: they change the file and stage the change for the next commit.
+
+$ git rm notes.txt
+$ git status --short
+
+Use --cached to remove a file from Git but keep it in your folder. This is useful when you committed a file by mistake, like a log or a file with passwords:
+
+$ git rm --cached notes.txt
+$ git status --short
+
+Add the file to .gitignore too, so it is not added again by mistake.
+
+remove a folder (-r)
+$ git rm -r old-folder
+
+renames or moves a file, and stages the change:
+$ git mv style.css main.css
+$ git status --short
+
+move file into folder
+$ git mv style.css css/style.css
